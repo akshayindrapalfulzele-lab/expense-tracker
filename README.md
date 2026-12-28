@@ -1,2 +1,9 @@
-# expense-tracker
-**Repository name**  ``` expense-tracker ```  **Description**  ``` Web app to add, delete and total expenses, built with HTML, CSS and JavaScript using localStorage. ```
+# Expense Tracker
+
+A small web app to add and delete expenses and see the total. Data is saved in your browser.
+
+## Tech stack
+HTML, CSS, JavaScript (localStorage)
+
+## Run it
+Open `index.html` in a browser.
